@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>RED-FAMILY VIP</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:14px;background:#0b0212;background:radial-gradient(ellipse at top,#3a0a4d 0%,#12031c 45%,#070109 100%);color:#efe3ff;font:14px Verdana,Tahoma,Arial,sans-serif}
+.wrap{width:100%;max-width:900px;margin:0 auto}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;text-align:center;padding:34px 14px 26px;border:2px solid #ffc107;background:#1d0624;background:linear-gradient(135deg,#8e0f2f 0%,#4a1470 55%,#1a0626 100%);box-shadow:0 0 28px rgba(255,193,7,.35),inset 0 0 40px rgba(0,0,0,.55)}
+.hero .crown{font-size:46px;line-height:1;color:#ffd54f;text-shadow:0 0 18px #ffb300}
+.hero h1{margin:8px 0 4px;font:bold 40px Georgia,'Times New Roman',serif;letter-spacing:8px;color:#fff3c4;text-shadow:0 0 14px #ff9800,0 2px 0 #7a4a00}
+.hero .tag{color:#ffe9a8;letter-spacing:6px;font-size:12px}
+.hero .line{height:2px;width:60%;margin:14px auto 0;background:#ffc107;background:linear-gradient(90deg,transparent,#ffc107,transparent)}
+
+/* ---------- SECTION TITLES ---------- */
+.sec{margin-top:22px}
+.sec h2{margin:0 0 10px;text-align:center;font:bold 20px Georgia,serif;letter-spacing:6px;color:#ffd54f;text-shadow:0 0 10px rgba(255,160,0,.6)}
+.sec h2:before,.sec h2:after{content:"\2726";color:#ff4d6d;margin:0 12px}
+
+/* ---------- WEAPONS ---------- */
+.guns{width:100%}
+.guns td{width:25%;text-align:center;padding:14px 6px;background:#2a1004;background:linear-gradient(180deg,#4a2108,#240c03);border:1px solid #ffc107;font:bold 20px Georgia,serif;letter-spacing:2px;color:#fff3c4;text-shadow:0 0 8px #ff9800}
+.guns small{display:block;margin-top:4px;font:11px Verdana,Arial;letter-spacing:2px;color:#d9b36b}
+.extra{margin-top:10px;text-align:center;font-size:15px;color:#ffe9a8}
+.extra b{color:#8dff9b}
+
+/* ---------- PERK CARDS ---------- */
+.cards{width:100%;border-spacing:8px}
+.cards td{width:50%;vertical-align:top;padding:16px 18px;background:#1e0a2b;border:1px solid #8a4bd1;border-top:4px solid #b388ff}
+.cards td.pow{border-color:#ff7a1a;background:#2a0f10;border-top-color:#ff9100}
+.ct{font:bold 18px Georgia,serif;letter-spacing:4px;margin-bottom:8px}
+.ct.a{color:#8fd0ff}
+.ct.b{color:#ffb74d}
+ul{margin:0;padding:0;list-style:none}
+li{padding:5px 0 5px 24px;position:relative;border-bottom:1px dotted rgba(255,255,255,.12);font-size:14px}
+li:before{content:"\2714";position:absolute;left:0;color:#7dff9d}
+li b{color:#8dff9b}
+li.hot:before{content:"\2605";color:#ffd54f}
+
+/* ---------- COMPARE TABLE ---------- */
+.cmp{width:100%;border:1px solid #7e3ab8;background:#1a0826;border-collapse:collapse}
+.cmp th{padding:10px;font:bold 15px Georgia,serif;letter-spacing:3px;background:#3a1060;color:#fff}
+.cmp th.g{background:#8a5a00;color:#fff3c4}
+.cmp td{padding:9px 12px;text-align:center;border-top:1px solid rgba(255,255,255,.1)}
+.cmp td.l{text-align:left;color:#d6c2ee}
+.cmp td.v{color:#9dffb0;font-weight:bold;background:rgba(255,193,7,.08)}
+.cmp td.n{color:#9c8ab0}
+
+/* ---------- COMMANDS ---------- */
+.cmd{text-align:center}
+.cmd span{display:inline-block;margin:5px;padding:8px 18px;background:#08334a;background:linear-gradient(180deg,#0e4d70,#062a3d);border:1px solid #29b6f6;color:#bdeeff;font:bold 18px 'Courier New',monospace;letter-spacing:1px}
+
+/* ---------- HOW TO GET ---------- */
+.steps{width:100%;border-spacing:8px}
+.steps td{width:33%;text-align:center;vertical-align:top;padding:14px 10px;background:#220a1a;border:1px solid #e53935}
+.steps .n{display:inline-block;width:38px;height:38px;line-height:36px;border-radius:19px;background:#e53935;color:#fff;font:bold 20px Georgia,serif;border:2px solid #ffd54f}
+.steps p{margin:8px 0 0;color:#ffd6dc;font-size:13px}
+
+.cta{margin-top:16px;text-align:center;padding:22px 12px;border:2px solid #5865f2;background:#10142e;background:linear-gradient(180deg,#1b2160,#0b0e2a);box-shadow:0 0 24px rgba(88,101,242,.45)}
+.cta .dc{display:inline-block;margin:8px 0;padding:10px 26px;background:#5865f2;color:#fff;font:bold 24px Verdana,Arial;letter-spacing:1px;border:2px solid #aab3ff}
+.cta .who{font:bold 18px Georgia,serif;letter-spacing:3px;color:#ffd54f}
+
+.foot{margin:22px 0 6px;text-align:center;color:#8e72aa;font-size:12px;letter-spacing:2px}
+
+/* ---------- PREMIUM EXTRAS ---------- */
+@keyframes shine{0%{background-position:-200% 0}100%{background-position:200% 0}}
+@keyframes glow{0%,100%{box-shadow:0 0 14px rgba(255,193,7,.35)}50%{box-shadow:0 0 30px rgba(255,193,7,.75)}}
+.hero{animation:glow 3.5s ease-in-out infinite}
+.hero h1{background:linear-gradient(90deg,#ffe082,#fff8e1,#ffca28,#fff8e1,#ffe082);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#ffd54f;text-shadow:none;filter:drop-shadow(0 0 10px rgba(255,152,0,.7));animation:shine 5s linear infinite}
+.grp{margin-top:14px}
+.grp .gt{display:block;text-align:center;font:bold 17px Georgia,serif;letter-spacing:6px;padding:8px 0;margin-bottom:10px;color:#fff;background:linear-gradient(90deg,transparent,rgba(138,75,209,.55),transparent)}
+.grp.pw .gt{background:linear-gradient(90deg,transparent,rgba(255,122,26,.6),transparent)}
+.tiles{display:flex;flex-wrap:wrap;margin:-5px}
+.tile{width:calc(33.33% - 10px);margin:5px;padding:16px 10px 14px;text-align:center;position:relative;background:linear-gradient(160deg,#2c1046,#16061f);border:1px solid #9a62e0;border-radius:6px;box-shadow:inset 0 0 22px rgba(154,98,224,.18)}
+.pw .tile{background:linear-gradient(160deg,#3a1608,#1c0707);border-color:#ff8f2a;box-shadow:inset 0 0 22px rgba(255,143,42,.2)}
+.tile.big{width:calc(66.66% - 10px)}
+.tile.gold{background:linear-gradient(160deg,#5a3a00,#241000);border:2px solid #ffd54f;animation:glow 3s ease-in-out infinite}
+.ic{width:54px;height:54px;line-height:54px;margin:0 auto 8px;border-radius:50%;font-size:26px;background:radial-gradient(circle,#4b2275,#1c0a2c);border:2px solid #c9a0ff;box-shadow:0 0 14px rgba(179,136,255,.6)}
+.pw .ic{background:radial-gradient(circle,#7a3207,#2b0d03);border-color:#ffb066;box-shadow:0 0 14px rgba(255,145,0,.65)}
+.tile.gold .ic{background:radial-gradient(circle,#a06a00,#3a2000);border-color:#ffe082;box-shadow:0 0 18px rgba(255,193,7,.9)}
+.tt{font:bold 15px Georgia,serif;letter-spacing:2px;color:#fff3c4}
+.td{margin-top:4px;font-size:12px;color:#cdb6e8;line-height:17px}
+.pw .td{color:#f0c9b0}
+.badge{position:absolute;top:-9px;right:10px;padding:2px 10px;font:bold 10px Verdana,Arial;letter-spacing:2px;color:#2b1500;background:linear-gradient(90deg,#ffd54f,#ffb300);border-radius:10px}
+@media (max-width:640px){.tile,.tile.big{width:calc(50% - 10px)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="hero">
+  <div class="crown">&#9819;</div>
+  <h1>RED-FAMILY VIP</h1>
+  <div class="tag">PREMIUM MEMBERSHIP &bull; EXCLUSIVE PERKS</div>
+  <div class="line"></div>
+</div>
+
+<div class="sec">
+  <h2>VIP GOLD ARSENAL</h2>
+  <table class="guns" cellspacing="8"><tr>
+    <td>M4A1<small>RIFLE</small></td>
+    <td>AK47<small>RIFLE</small></td>
+    <td>AWP<small>SNIPER</small></td>
+    <td>SG550<small>AUTO SNIPER</small></td>
+  </tr></table>
+  <div class="extra">+ <b>Desert Eagle</b> &nbsp;&amp;&nbsp; <b>Triple Jump (3x)</b></div>
+</div>
+
+<div class="sec">
+  <h2>SPECIAL VIP PERKS</h2>
+
+  <div class="grp">
+    <span class="gt">&#10022; STYLE &#10022;</span>
+    <div class="tiles">
+      <div class="tile"><div class="ic">&#128737;</div><div class="tt">TEAM MODEL</div><div class="td">CT Blue &amp; T Red<br>exclusive VIP skin</div></div>
+      <div class="tile"><div class="ic">&#127752;</div><div class="tt">COLOR TRAILS</div><div class="td">Green, Blue or Red<br>trail behind you</div></div>
+      <div class="tile"><div class="ic">&#127894;</div><div class="tt">VIP TAG</div><div class="td">Your own VIP tag<br>on the scoreboard</div></div>
+      <div class="tile"><div class="ic">&#128226;</div><div class="tt">JOIN MESSAGE</div><div class="td">The whole server sees<br>when a VIP joins</div></div>
+      <div class="tile"><div class="ic">&#128172;</div><div class="tt">ADMIN CHAT</div><div class="td">Talk in the<br>admin chat</div></div>
+    </div>
+  </div>
+
+  <div class="grp pw">
+    <span class="gt">&#10022; POWER &#10022;</span>
+    <div class="tiles">
+      <div class="tile big gold"><span class="badge">VIP GOLD</span><div class="ic">&#128640;</div><div class="tt">TRIPLE JUMP (3x)</div><div class="td">Jump, then jump again, then once more in the air.<br>Reach places nobody else can.</div></div>
+      <div class="tile"><div class="ic">&#10084;</div><div class="tt">120 HP</div><div class="td">Start every round<br>with extra health</div></div>
+      <div class="tile"><div class="ic">&#128737;</div><div class="tt">ARMOR + HELMET</div><div class="td">Free armor and<br>helmet every round</div></div>
+      <div class="tile"><div class="ic">&#129666;</div><div class="tt">NO FALL DAMAGE</div><div class="td">Jump from any height<br>and land safe</div></div>
+      <div class="tile"><div class="ic">&#127768;</div><div class="tt">LOW GRAVITY</div><div class="td">Float higher,<br>move lighter</div></div>
+      <div class="tile"><div class="ic">&#128374;</div><div class="tt">NO FLASH</div><div class="td">Flashbangs<br>cannot blind you</div></div>
+      <div class="tile"><div class="ic">&#128163;</div><div class="tt">GRENADES</div><div class="td">HE, Flash and Smoke<br>from Round 2</div></div>
+      <div class="tile big gold"><span class="badge">KILL BONUS</span><div class="ic">&#9876;</div><div class="tt">+15 HP PER KILL &bull; +25 HP PER HEADSHOT</div><div class="td">Every kill heals you.<br>Headshots heal you even more.</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="sec">
+  <h2>NORMAL vs VIP</h2>
+  <table class="cmp">
+    <tr><th></th><th>NORMAL</th><th class="g">&#9733; VIP GOLD</th></tr>
+    <tr><td class="l">Guns</td><td class="n">M4A1, AK47</td><td class="v">M4A1, AK47, AWP, SG550</td></tr>
+    <tr><td class="l">Jumps</td><td class="n">1</td><td class="v">3 (Triple Jump)</td></tr>
+    <tr><td class="l">Health</td><td class="n">100 HP</td><td class="v">120 HP</td></tr>
+    <tr><td class="l">Fall damage</td><td class="n">Yes</td><td class="v">None</td></tr>
+    <tr><td class="l">Flash</td><td class="n">Blinds you</td><td class="v">No Flash</td></tr>
+    <tr><td class="l">HP for kills</td><td class="n">&mdash;</td><td class="v">+15 (HS +25)</td></tr>
+    <tr><td class="l">Join message &amp; tag</td><td class="n">&mdash;</td><td class="v">Yes</td></tr>
+  </table>
+</div>
+
+<div class="sec">
+  <h2>COMMANDS</h2>
+  <div class="cmd"><span>/vipmenu</span><span>/vipinfo</span><span>/vips</span></div>
+</div>
+
+<div class="sec">
+  <h2>HOW TO GET VIP</h2>
+  <table class="steps" cellspacing="8"><tr>
+    <td><span class="n">1</span><p>Join our Discord server</p></td>
+    <td><span class="n">2</span><p>Contact the owners</p></td>
+    <td><span class="n">3</span><p>Get your VIP GOLD in the server</p></td>
+  </tr></table>
+  <div class="cta">
+    <div>Join our Discord</div>
+    <div class="dc">discord.gg/MZJhjMrVh</div>
+    <div>Contact</div>
+    <div class="who">VOLT &amp; PRIME UZAIR</div>
+  </div>
+</div>
+
+<div class="foot">&copy; RED-FAMILY COMMUNITY &bull; PLAY HARD, PLAY LOYAL</div>
+
+</div>
+</body>
+</html>
