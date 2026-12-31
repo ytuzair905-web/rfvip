@@ -5,6 +5,7 @@
 <title>RED-FAMILY VIP</title>
 <style>
 *{box-sizing:border-box}
+html,body{height:auto;overflow:auto}
 body{margin:0;padding:14px;background:#0b0212;background:radial-gradient(ellipse at top,#3a0a4d 0%,#12031c 45%,#070109 100%);color:#efe3ff;font:14px Verdana,Tahoma,Arial,sans-serif}
 .wrap{width:100%;max-width:900px;margin:0 auto}
 
@@ -66,18 +67,15 @@ li.hot:before{content:"\2605";color:#ffd54f}
 .foot{margin:22px 0 6px;text-align:center;color:#8e72aa;font-size:12px;letter-spacing:2px}
 
 /* ---------- PREMIUM EXTRAS ---------- */
-@keyframes shine{0%{background-position:-200% 0}100%{background-position:200% 0}}
-@keyframes glow{0%,100%{box-shadow:0 0 14px rgba(255,193,7,.35)}50%{box-shadow:0 0 30px rgba(255,193,7,.75)}}
-.hero{animation:glow 3.5s ease-in-out infinite}
-.hero h1{background:linear-gradient(90deg,#ffe082,#fff8e1,#ffca28,#fff8e1,#ffe082);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#ffd54f;text-shadow:none;filter:drop-shadow(0 0 10px rgba(255,152,0,.7));animation:shine 5s linear infinite}
+.hero h1{color:#ffd54f}
 .grp{margin-top:14px}
 .grp .gt{display:block;text-align:center;font:bold 17px Georgia,serif;letter-spacing:6px;padding:8px 0;margin-bottom:10px;color:#fff;background:linear-gradient(90deg,transparent,rgba(138,75,209,.55),transparent)}
 .grp.pw .gt{background:linear-gradient(90deg,transparent,rgba(255,122,26,.6),transparent)}
-.tiles{display:flex;flex-wrap:wrap;margin:-5px}
-.tile{width:calc(33.33% - 10px);margin:5px;padding:16px 10px 14px;text-align:center;position:relative;background:linear-gradient(160deg,#2c1046,#16061f);border:1px solid #9a62e0;border-radius:6px;box-shadow:inset 0 0 22px rgba(154,98,224,.18)}
-.pw .tile{background:linear-gradient(160deg,#3a1608,#1c0707);border-color:#ff8f2a;box-shadow:inset 0 0 22px rgba(255,143,42,.2)}
-.tile.big{width:calc(66.66% - 10px)}
-.tile.gold{background:linear-gradient(160deg,#5a3a00,#241000);border:2px solid #ffd54f;animation:glow 3s ease-in-out infinite}
+.tiles{text-align:center}
+.tile{display:inline-block;vertical-align:top;width:29.5%;margin:1.3%;background-color:#22093a;padding:16px 10px 14px;text-align:center;position:relative;background:linear-gradient(160deg,#2c1046,#16061f);border:1px solid #9a62e0;border-radius:6px;box-shadow:inset 0 0 22px rgba(154,98,224,.18)}
+.pw .tile{background-color:#2a0d07;background:linear-gradient(160deg,#3a1608,#1c0707);border-color:#ff8f2a;box-shadow:inset 0 0 22px rgba(255,143,42,.2)}
+.tile.big{width:61.6%}
+.tile.gold{background-color:#3a2000;background:linear-gradient(160deg,#5a3a00,#241000);border:2px solid #ffd54f}
 .ic{width:54px;height:54px;line-height:54px;margin:0 auto 8px;border-radius:50%;font-size:26px;background:radial-gradient(circle,#4b2275,#1c0a2c);border:2px solid #c9a0ff;box-shadow:0 0 14px rgba(179,136,255,.6)}
 .pw .ic{background:radial-gradient(circle,#7a3207,#2b0d03);border-color:#ffb066;box-shadow:0 0 14px rgba(255,145,0,.65)}
 .tile.gold .ic{background:radial-gradient(circle,#a06a00,#3a2000);border-color:#ffe082;box-shadow:0 0 18px rgba(255,193,7,.9)}
@@ -85,7 +83,6 @@ li.hot:before{content:"\2605";color:#ffd54f}
 .td{margin-top:4px;font-size:12px;color:#cdb6e8;line-height:17px}
 .pw .td{color:#f0c9b0}
 .badge{position:absolute;top:-9px;right:10px;padding:2px 10px;font:bold 10px Verdana,Arial;letter-spacing:2px;color:#2b1500;background:linear-gradient(90deg,#ffd54f,#ffb300);border-radius:10px}
-@media (max-width:640px){.tile,.tile.big{width:calc(50% - 10px)}}
 </style>
 </head>
 <body>
